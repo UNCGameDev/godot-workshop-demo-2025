@@ -1,0 +1,20 @@
+[gd_scene load_steps=4 format=3 uid="uid://c5synjrdmtrhh"]
+
+[ext_resource type="Script" uid="uid://b8crvvidvaxvk" path="res://Sample/Player/player.gd" id="1_4ntmi"]
+[ext_resource type="SpriteFrames" uid="uid://df8ej2bu5fw6y" path="res://Sample/Player/playerSpriteFrames.tres" id="2_btcbx"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_gwnis"]
+radius = 7.0
+height = 24.0
+
+[node name="Player" type="CharacterBody2D"]
+collision_layer = 2
+script = ExtResource("1_4ntmi")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CapsuleShape2D_gwnis")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = ExtResource("2_btcbx")
+animation = &"idle"
+autoplay = "idle"

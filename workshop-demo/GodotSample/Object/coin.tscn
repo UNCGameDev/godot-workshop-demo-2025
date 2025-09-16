@@ -1,0 +1,24 @@
+[gd_scene load_steps=4 format=3 uid="uid://lwhjtm5xiqs5"]
+
+[ext_resource type="Script" uid="uid://cg1esh51rljto" path="res://Sample/Object/coin.gd" id="1_k6men"]
+[ext_resource type="Texture2D" uid="uid://ch2dm5oq25ahm" path="res://Sample/Object/object_tileset.png" id="2_a8qgq"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_j7wu3"]
+
+[node name="Coin" type="Node2D"]
+script = ExtResource("1_k6men")
+
+[node name="Area2D" type="Area2D" parent="."]
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+shape = SubResource("CircleShape2D_j7wu3")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("2_a8qgq")
+hframes = 4
+vframes = 4
+frame = 2
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]

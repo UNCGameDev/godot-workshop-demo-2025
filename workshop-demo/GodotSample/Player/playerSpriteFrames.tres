@@ -1,0 +1,63 @@
+[gd_resource type="SpriteFrames" load_steps=8 format=3 uid="uid://df8ej2bu5fw6y"]
+
+[ext_resource type="Texture2D" uid="uid://pst8npeafh1k" path="res://Sample/Player/witch_sprites.png" id="1_btsg4"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q0as1"]
+atlas = ExtResource("1_btsg4")
+region = Rect2(0, 96, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0e5q5"]
+atlas = ExtResource("1_btsg4")
+region = Rect2(48, 240, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hsjok"]
+atlas = ExtResource("1_btsg4")
+region = Rect2(48, 96, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lo83w"]
+atlas = ExtResource("1_btsg4")
+region = Rect2(0, 96, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cf441"]
+atlas = ExtResource("1_btsg4")
+region = Rect2(16, 96, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qn3lp"]
+atlas = ExtResource("1_btsg4")
+region = Rect2(32, 96, 16, 24)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q0as1")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0e5q5")
+}],
+"loop": true,
+"name": &"jump",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hsjok")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lo83w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cf441")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qn3lp")
+}],
+"loop": true,
+"name": &"walk",
+"speed": 5.0
+}]
