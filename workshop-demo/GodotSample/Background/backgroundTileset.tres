@@ -1,6 +1,6 @@
-[gd_resource type="TileSet" load_steps=3 format=3 uid="uid://dfuuqj3lndrvr"]
+[gd_resource type="TileSet" format=3 uid="uid://dfuuqj3lndrvr"]
 
-[ext_resource type="Texture2D" uid="uid://dml1m4d2gjio0" path="res://Sample/Background/background_tileset.png" id="1_jfr5m"]
+[ext_resource type="Texture2D" uid="uid://dml1m4d2gjio0" path="res://GodotSample/Background/background_tileset.png" id="1_jfr5m"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_0xm2m"]
 texture = ExtResource("1_jfr5m")

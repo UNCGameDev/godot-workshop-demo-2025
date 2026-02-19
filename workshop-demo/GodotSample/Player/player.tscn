@@ -1,20 +1,20 @@
-[gd_scene load_steps=4 format=3 uid="uid://c5synjrdmtrhh"]
+[gd_scene format=3 uid="uid://c5synjrdmtrhh"]
 
-[ext_resource type="Script" uid="uid://b8crvvidvaxvk" path="res://Sample/Player/player.gd" id="1_4ntmi"]
-[ext_resource type="SpriteFrames" uid="uid://df8ej2bu5fw6y" path="res://Sample/Player/playerSpriteFrames.tres" id="2_btcbx"]
+[ext_resource type="Script" uid="uid://b8crvvidvaxvk" path="res://GodotSample/Player/player.gd" id="1_4ntmi"]
+[ext_resource type="SpriteFrames" uid="uid://df8ej2bu5fw6y" path="res://GodotSample/Player/playerSpriteFrames.tres" id="2_btcbx"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_gwnis"]
 radius = 7.0
 height = 24.0
 
-[node name="Player" type="CharacterBody2D"]
+[node name="Player" type="CharacterBody2D" unique_id=911344292]
 collision_layer = 2
 script = ExtResource("1_4ntmi")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1103106833]
 shape = SubResource("CapsuleShape2D_gwnis")
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=296880360]
 sprite_frames = ExtResource("2_btcbx")
-animation = &"idle"
+animation = &"walk"
 autoplay = "idle"

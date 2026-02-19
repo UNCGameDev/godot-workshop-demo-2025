@@ -1,6 +1,6 @@
-[gd_resource type="SpriteFrames" load_steps=8 format=3 uid="uid://df8ej2bu5fw6y"]
+[gd_resource type="SpriteFrames" format=3 uid="uid://df8ej2bu5fw6y"]
 
-[ext_resource type="Texture2D" uid="uid://pst8npeafh1k" path="res://Sample/Player/witch_sprites.png" id="1_btsg4"]
+[ext_resource type="Texture2D" uid="uid://pst8npeafh1k" path="res://GodotSample/Player/witch_sprites.png" id="1_btsg4"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_q0as1"]
 atlas = ExtResource("1_btsg4")
